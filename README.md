@@ -17,6 +17,46 @@ from real-time image effects on the phone to AI services in production.</p>
 
 <br/>
 
+<div align="center">
+
+<sub><b>F E A T U R E D &nbsp;&nbsp; P R O D U C T</b></sub>
+
+<br/><br/>
+
+<a href="https://elsewonder.com/"><img src="https://play-lh.googleusercontent.com/r5PQsQyNLTMshQXhyTyxBUPgYsM4CJALP3FR1o6ZRPEN2Vj1HzDb_KqGf_s5Hk7cLiE0-5OdkGzfit8yjGE10Jg=w1024" width="100%" alt="Elsewonder: AI Photo Editor" /></a>
+
+<h2>Elsewonder &nbsp;·&nbsp; AI Photo Editor</h2>
+
+<p>AI makeup, face shaping, hundreds of aesthetic looks and pro AI tools,<br/>
+with a live before / after on every edit. Built end to end, live on Google Play.</p>
+
+<p>
+<a href="https://elsewonder.com/"><img src="https://img.shields.io/badge/elsewonder.com%20%E2%86%97-0D1117?style=for-the-badge" height="40" alt="Official website: elsewonder.com" /></a>
+&nbsp;&nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.buldailabs.elsewonder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60" alt="Get it on Google Play" /></a>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>AI Makeup &amp; Face Shape</b><br/>
+      <sub>Lipstick, lip plump, lashes, blush and eyeshadow, plus fine controls for the nose, brows and lips.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>Aesthetic Looks</b><br/>
+      <sub>Hundreds of film, analog print, dreamy glow and pearl looks in 20 families.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>AI Tools</b><br/>
+      <sub>Background remover, colorize, AI enhance and smart clarity, in one canvas.</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
 <h3>Focus</h3>
 
 <table>
@@ -43,33 +83,6 @@ from real-time image effects on the phone to AI services in production.</p>
 </table>
 
 <br/>
-
-<h3>Featured Product</h3>
-
-<table>
-  <tr>
-    <td width="150" align="center" valign="middle">
-      <a href="https://elsewonder.com/">
-        <img src="https://play-lh.googleusercontent.com/sqAQI75_Bg45yDDoP1vKVP-y0ErrOGBNNJHaxxNLoBOXoDpZYU-RYnX9fnB9vPNFuZriU6plGRAUtwPXiETA=s256" width="120" alt="Elsewonder logo" />
-      </a>
-    </td>
-    <td valign="top">
-      <h3>Elsewonder: AI Photo Editor</h3>
-      <p>An AI photo editor for Android that turns everyday photos into editorial shots.
-      Try makeup, reshape features, find your aesthetic and colorize old photos, with a live before / after on every edit.</p>
-      <ul>
-        <li><b>AI Makeup &amp; Face Shape</b>: lipstick, lip plump, lashes, blush, eyeshadow and fine controls for the nose, brows and lips</li>
-        <li><b>Aesthetic Looks</b>: hundreds of film, analog print, dreamy glow and pearl looks in 20 families</li>
-        <li><b>AI Tools</b>: background remover, colorize, AI enhance and smart clarity</li>
-      </ul>
-      <p>
-        <a href="https://elsewonder.com/"><img src="https://img.shields.io/badge/Official_Website-elsewonder.com-F45152?style=for-the-badge&amp;labelColor=17141A" height="34" alt="Official Website: elsewonder.com" /></a>
-        &nbsp;
-        <a href="https://play.google.com/store/apps/details?id=com.buldailabs.elsewonder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="52" alt="Get it on Google Play" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
 
 <br/>
 
