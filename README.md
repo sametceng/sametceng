@@ -1,28 +1,131 @@
-Hi 👋 My name is Samet Buldanlıoğlu
-===================================
+<div align="center">
 
-Pythoner, AI and ML
--------------------------------
+<h1>Samet Buldanlıoğlu</h1>
 
-* 🌍  I'm based in İzmir
-* ✉️  You can contact me at [buldanlioglusamet@gmail.com](mailto:buldanlioglusamet@gmail.com)
-* 🧠  Interested in: ML, Computer Vision, Image Processing
-* 🤝  I'm open to collaborating on interesting projects
+<p><b>Mobile Developer&nbsp;&nbsp;·&nbsp;&nbsp;AI &amp; Computer Vision</b></p>
 
+<p>I build mobile products where artificial intelligence meets everyday photography,<br/>
+from real-time image effects on the phone to AI services in production.</p>
 
-<a href="https://www.github.com/sametceng" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/sametceng?logo=github&style=for-the-badge&color=6366f1&labelColor=1e3a8a" /></a>
-
-### Skills
-
-
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" width="36" height="36" alt="Kotlin" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/blender-colored.svg" width="36" height="36" alt="Blender" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
+<p>
+<a href="mailto:buldanlioglusamet@gmail.com">buldanlioglusamet@gmail.com</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;İzmir, Türkiye&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/sametceng">github.com/sametceng</a>
 </p>
 
+</div>
 
-### Socials
+<br/>
 
-<p align="left"> <a href="https://www.github.com/sametceng" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a></p>
+<h3>Focus</h3>
 
-### Badges
+<table>
+  <tr>
+    <td width="230"><b>Mobile Development</b></td>
+    <td>Native Android in Kotlin and cross-platform apps in React Native and Expo</td>
+  </tr>
+  <tr>
+    <td><b>Artificial Intelligence</b></td>
+    <td>AI features designed into real products, from the model to the interface</td>
+  </tr>
+  <tr>
+    <td><b>Machine Learning</b></td>
+    <td>Training, evaluating and shipping classic ML and deep learning models</td>
+  </tr>
+  <tr>
+    <td><b>Computer Vision</b></td>
+    <td>Face landmarks, segmentation, colorization and photo enhancement</td>
+  </tr>
+  <tr>
+    <td><b>Image Processing</b></td>
+    <td>Color grading, film looks and GPU effects that run in real time</td>
+  </tr>
+</table>
+
+<br/>
+
+<h3>Featured Product</h3>
+
+<table>
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <a href="https://elsewonder.com/">
+        <img src="https://play-lh.googleusercontent.com/sqAQI75_Bg45yDDoP1vKVP-y0ErrOGBNNJHaxxNLoBOXoDpZYU-RYnX9fnB9vPNFuZriU6plGRAUtwPXiETA=s256" width="120" alt="Elsewonder logo" />
+      </a>
+    </td>
+    <td valign="top">
+      <h3>Elsewonder: AI Photo Editor</h3>
+      <p>An AI photo editor for Android that turns everyday photos into editorial shots.
+      Try makeup, reshape features, find your aesthetic and colorize old photos, with a live before / after on every edit.</p>
+      <ul>
+        <li><b>AI Makeup &amp; Face Shape</b>: lipstick, lip plump, lashes, blush, eyeshadow and fine controls for the nose, brows and lips</li>
+        <li><b>Aesthetic Looks</b>: hundreds of film, analog print, dreamy glow and pearl looks in 20 families</li>
+        <li><b>AI Tools</b>: background remover, colorize, AI enhance and smart clarity</li>
+      </ul>
+      <p>
+        <a href="https://elsewonder.com/"><img src="https://img.shields.io/badge/Official_Website-elsewonder.com-F45152?style=for-the-badge&amp;labelColor=17141A" height="34" alt="Official Website: elsewonder.com" /></a>
+        &nbsp;
+        <a href="https://play.google.com/store/apps/details?id=com.buldailabs.elsewonder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="52" alt="Get it on Google Play" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<h3>Tech Stack</h3>
+
+<table>
+  <tr>
+    <td width="230"><b>Mobile</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,firebase&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,firebase&amp;theme=light" height="40" alt="Kotlin, Android, React Native, TypeScript, Firebase" />
+      </picture>
+      <br/><sub>Kotlin · Android · React Native · Expo · TypeScript · Firebase · Skia</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI · ML · Vision</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&amp;theme=light" height="40" alt="Python, PyTorch, OpenCV, scikit-learn" />
+      </picture>
+      <br/><sub>Python · PyTorch · OpenCV · scikit-learn · MediaPipe · ONNX Runtime · NumPy · Jupyter</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; Cloud</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,postgres,docker,linux,cloudflare,nodejs,mongodb&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,linux,cloudflare,nodejs,mongodb&amp;theme=light" height="40" alt="FastAPI, PostgreSQL, Docker, Linux, Cloudflare, Node.js, MongoDB" />
+      </picture>
+      <br/><sub>FastAPI · PostgreSQL · Docker · Linux · Cloudflare · Node.js · MongoDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web &amp; Tools</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,html,css,astro,java,git,blender&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=js,html,css,astro,java,git,blender&amp;theme=light" height="40" alt="JavaScript, HTML, CSS, Astro, Java, Git, Blender" />
+      </picture>
+      <br/><sub>JavaScript · HTML · CSS · Astro · Java · Git · Blender</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<h3>Now</h3>
+
+- Building and growing **[Elsewonder](https://elsewonder.com/)**, an AI photo editor live on Google Play
+- Exploring computer vision, NLP and machine learning that runs on the phone
+- Open to collaborating on interesting projects
+
+<br/>
+
+<div align="center"><sub>Designed and built in İzmir.</sub></div>
