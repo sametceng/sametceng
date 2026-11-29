@@ -31,9 +31,9 @@ from real-time image effects on the phone to AI services in production.</p>
 with a live before / after on every edit. Built end to end, live on Google Play.</p>
 
 <p>
-<a href="https://elsewonder.com/"><img src="https://img.shields.io/badge/elsewonder.com%20%E2%86%97-0D1117?style=for-the-badge" height="40" alt="Official website: elsewonder.com" /></a>
+<a href="https://elsewonder.com/"><img src="https://img.shields.io/badge/elsewonder.com%20%E2%86%97-F45152?style=for-the-badge" alt="Official website: elsewonder.com" /></a>
 &nbsp;&nbsp;
-<a href="https://play.google.com/store/apps/details?id=com.buldailabs.elsewonder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60" alt="Get it on Google Play" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.buldailabs.elsewonder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="42" alt="Get it on Google Play" /></a>
 </p>
 
 <table>
