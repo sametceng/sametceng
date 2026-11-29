@@ -80,8 +80,8 @@ from real-time image effects on the phone to AI services in production.</p>
     <td width="230"><b>Mobile</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,firebase&amp;theme=dark" />
-        <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,firebase&amp;theme=light" height="40" alt="Kotlin, Android, React Native, TypeScript, Firebase" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Creact%2Cts%2Cfirebase&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Creact%2Cts%2Cfirebase&amp;theme=light" height="40" alt="Kotlin, Android, React Native, TypeScript, Firebase" />
       </picture>
       <br/><sub>Kotlin · Android · React Native · Expo · TypeScript · Firebase · Skia</sub>
     </td>
@@ -90,8 +90,8 @@ from real-time image effects on the phone to AI services in production.</p>
     <td><b>AI · ML · Vision</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&amp;theme=dark" />
-        <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&amp;theme=light" height="40" alt="Python, PyTorch, OpenCV, scikit-learn" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn&amp;theme=light" height="40" alt="Python, PyTorch, OpenCV, scikit-learn" />
       </picture>
       <br/><sub>Python · PyTorch · OpenCV · scikit-learn · MediaPipe · ONNX Runtime · NumPy · Jupyter</sub>
     </td>
@@ -100,8 +100,8 @@ from real-time image effects on the phone to AI services in production.</p>
     <td><b>Backend &amp; Cloud</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,postgres,docker,linux,cloudflare,nodejs,mongodb&amp;theme=dark" />
-        <img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,linux,cloudflare,nodejs,mongodb&amp;theme=light" height="40" alt="FastAPI, PostgreSQL, Docker, Linux, Cloudflare, Node.js, MongoDB" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Cdocker%2Clinux%2Ccloudflare%2Cnodejs%2Cmongodb&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Cdocker%2Clinux%2Ccloudflare%2Cnodejs%2Cmongodb&amp;theme=light" height="40" alt="FastAPI, PostgreSQL, Docker, Linux, Cloudflare, Node.js, MongoDB" />
       </picture>
       <br/><sub>FastAPI · PostgreSQL · Docker · Linux · Cloudflare · Node.js · MongoDB</sub>
     </td>
@@ -110,8 +110,8 @@ from real-time image effects on the phone to AI services in production.</p>
     <td><b>Web &amp; Tools</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,html,css,astro,java,git,blender&amp;theme=dark" />
-        <img src="https://skillicons.dev/icons?i=js,html,css,astro,java,git,blender&amp;theme=light" height="40" alt="JavaScript, HTML, CSS, Astro, Java, Git, Blender" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Castro%2Cjava%2Cgit%2Cblender&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Castro%2Cjava%2Cgit%2Cblender&amp;theme=light" height="40" alt="JavaScript, HTML, CSS, Astro, Java, Git, Blender" />
       </picture>
       <br/><sub>JavaScript · HTML · CSS · Astro · Java · Git · Blender</sub>
     </td>
